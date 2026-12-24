@@ -2,7 +2,7 @@
 
 **Tên ứng dụng:** ScreenApp
 
-**Sinh viên:** Nguyễn Đức Dưỡng
+**Sinh viên:** Nguyễn Đức Dưỡng 
 
 ## 1. Giới thiệu
 ScreenApp là ứng dụng React Native giúp nhận diện kích thước màn hình và tự động điều chỉnh giao diện theo chiều rộng thiết bị.
